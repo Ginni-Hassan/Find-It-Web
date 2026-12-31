@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard | FindIt</title>
+  <link rel="stylesheet" href="../assets/vendor/poppins/poppins.css">
+  <link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header></header>
+  <main>
+<div class="container dash"><aside class="side"><a href="#top"><i class="fa-solid fa-gauge"></i> Overview</a><a href="#reports"><i class="fa-solid fa-file-lines"></i> Reports</a><a href="#claims"><i class="fa-solid fa-hand"></i> Claims</a><a href="#users"><i class="fa-solid fa-users"></i> Users</a><a href="#categories"><i class="fa-solid fa-tags"></i> Categories</a><a href="#activity"><i class="fa-solid fa-clock"></i> Activity</a><a href="#statistics"><i class="fa-solid fa-chart-column"></i> Statistics</a></aside><div id="top"><h1>Admin Dashboard</h1><div class="stats" id="adminStats"></div><h2 id="reports">Reports and item statuses</h2><div id="reportsBox"></div><h2 id="claims">Ownership claims</h2><div id="claimsBox"></div><h2 id="users">Users</h2><div id="usersBox"></div><h2 id="categories">Categories</h2><form class="inline" id="catForm"><input name="cat" placeholder="New category" maxlength="30" aria-label="New category"><button class="btn">Add</button></form><div id="catsBox"></div><h2 id="activity">Recent activity</h2><ul class="list" id="activityBox"></ul><h2 id="statistics">System statistics</h2><div class="card pad" id="statsBox"></div></div></div>
+  </main>
+  <footer></footer>
+  <script src="../js/main.js"></script>
+  <script src="../js/items.js"></script>
+  <script src="../js/dashboard.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>

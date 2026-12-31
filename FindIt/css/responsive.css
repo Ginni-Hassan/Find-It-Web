@@ -1,0 +1,8 @@
+@media (max-width:980px){
+  #menu{display:block}.links{display:none;order:3;width:100%;flex-direction:column;align-items:flex-start;padding-bottom:1rem}.links.open{display:flex}
+}
+@media (max-width:760px){
+  .two,.dash{grid-template-columns:minmax(0,1fr)}
+  .side{position:static;display:flex;flex-wrap:wrap}
+  .hero{padding:3rem 0}.hero form{flex-direction:column}.hero input{flex:none}
+}

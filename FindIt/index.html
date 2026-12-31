@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | FindIt</title>
+  <link rel="stylesheet" href="assets/vendor/poppins/poppins.css">
+  <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header></header>
+  <main>
+<div class="hero"><div class="container">
+  <h1>Lost Something? Let's Find It!</h1><p>Lost Something? Find It. Found Something? Return It.</p>
+  <form action="pages/browse.html"><input name="q" placeholder="Search items by name or location" aria-label="Search"><button class="btn">Search</button></form>
+  <div class="row center"><a class="btn alt" href="pages/report-item.html?type=lost">Report Lost Item</a><a class="btn" href="pages/report-item.html?type=found">Report Found Item</a></div>
+</div></div>
+<section class="container">
+  <div class="grid">
+    <div class="card pad"><h2 id="sLost" style="margin:0">0</h2>Lost items</div>
+    <div class="card pad"><h2 id="sFound" style="margin:0">0</h2>Found items</div>
+    <div class="card pad"><h2 id="sReturned" style="margin:0">0</h2>Returned items</div>
+  </div>
+  <h2>Recently Reported Items</h2><div class="grid" id="recent"></div>
+  <h2>How It Works</h2><div class="grid">
+    <div class="card pad"><h3>1. Report</h3><p>Create an account and describe the item you lost or found.</p></div>
+    <div class="card pad"><h3>2. Match</h3><p>Search listings and check the suggested matches.</p></div>
+    <div class="card pad"><h3>3. Return</h3><p>Claim or contact, then mark the item as returned.</p></div>
+  </div>
+  <h2>Categories</h2><p>Most searched:</p><div id="popular"></div><div class="grid" id="cats"></div>
+  <div class="cta"><h2>Help someone get their belongings back</h2><a class="btn teal" href="pages/report-item.html">Report an item</a></div>
+</section>
+  </main>
+  <footer></footer>
+  <script src="js/main.js"></script>
+  <script src="js/items.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
